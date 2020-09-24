@@ -1,7 +1,7 @@
 Welcome to the HelloWorld wiki!
 
-[x] Turn on Wiki
-[x] .
-[x] .
-[ ] .
-[ ] Profit!
+`[x] Turn on Wiki`
+`[x] .`
+`[x] .`
+`[ ] .`
+`[ ] Profit!`
